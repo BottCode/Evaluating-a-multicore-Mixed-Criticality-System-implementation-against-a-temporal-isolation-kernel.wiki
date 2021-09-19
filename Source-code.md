@@ -54,6 +54,23 @@ begin
 end CPU_BE_Detected;
 ```
 
+# `Start_Monitor` procedure
+```Ada
+procedure Start_Monitor (For_Time : System.BB.Time.Time_Span) is
+  --  stack allocation
+begin
+  --  ... log stuff ...
+
+  Set_Handler
+        (Event =>
+            BE_Happened (CPU_Id),
+        At_Time =>
+            For_Time + Real_Time_No_Elab.Clock,
+        Handler =>
+            CPU_BE_Detected'Access);
+end Start_Monitor;
+```
+
 # `Clear_Monitor` procedure
 ```Ada
 procedure Clear_Monitor (Cancelled : out Boolean) is
