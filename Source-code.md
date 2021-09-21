@@ -3,11 +3,8 @@ In this page we report the most important pieces of source code.
 # Synthetic task
 ```Ada
 task body Synthetic_Task is
-    Next_Period : Ada.Real_Time.Time := 
-        Ada.Real_Time.Time_First + 
-            Ada.Real_Time.Microseconds (Initial_Delay.Delay_Time);
-    Period_To_Add : constant Ada.Real_Time.Time_Span :=
-                        Ada.Real_Time.Microseconds (Period);
+    Next_Period : Ada.Real_Time.Time := Ada.Real_Time.Time_First + Ada.Real_Time.Microseconds (Initial_Delay.Delay_Time);
+    Period_To_Add : constant Ada.Real_Time.Time_Span := Ada.Real_Time.Microseconds (Period);
     I : Natural := 0;
 begin
     --  Initialization operations ...
