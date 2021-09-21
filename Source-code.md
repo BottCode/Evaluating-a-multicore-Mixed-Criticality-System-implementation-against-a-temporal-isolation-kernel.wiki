@@ -24,23 +24,6 @@ package CPU_Budget_Monitor is
 end CPU_Budget_Monitor;
 ```
 
-# Synthetic task
-```Ada
-task body Synthetic_Task is
-    Next_Period : Ada.Real_Time.Time := Ada.Real_Time.Time_First + Ada.Real_Time.Microseconds (Initial_Delay.Delay_Time);
-    Period_To_Add : constant Ada.Real_Time.Time_Span := Ada.Real_Time.Microseconds (Period);
-    I : Natural := 0;
-begin
-    --  Initialization operations ...
-    loop
-        delay until Next_Period;
-        Small_Whetstone (Get_Workload (ID, I));
-        I := I + 1;
-        Next_Period := Next_Period + Period_To_Add;
-    end loop;
-end Syntetic_Task;
-```
-
 # `CPU_BE_Detected` procedure
 ```Ada
 procedure CPU_BE_Detected (E : in out Timing_Event) is
@@ -110,3 +93,19 @@ begin
 end Clear_Monitor;
 ```
 
+# Synthetic task
+```Ada
+task body Synthetic_Task is
+    Next_Period : Ada.Real_Time.Time := Ada.Real_Time.Time_First + Ada.Real_Time.Microseconds (Initial_Delay.Delay_Time);
+    Period_To_Add : constant Ada.Real_Time.Time_Span := Ada.Real_Time.Microseconds (Period);
+    I : Natural := 0;
+begin
+    --  Initialization operations ...
+    loop
+        delay until Next_Period;
+        Small_Whetstone (Get_Workload (ID, I));
+        I := I + 1;
+        Next_Period := Next_Period + Period_To_Add;
+    end loop;
+end Syntetic_Task;
+```
