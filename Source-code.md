@@ -94,6 +94,9 @@ end Clear_Monitor;
 ```
 
 # Synthetic task
+
+Check the `Small_Whetstone` procedure [here](https://github.com/BottCode/synthetic-Ada-tasksets-generation-for-a-MCS-semi-partitioned-model-or-RTEMS-on-XtratuM/blob/1ece41d05717d902eb6023e0a7c4fb46cc80ce56/dual-core-version/Ada_tasksets/common/production_workload.adb)
+
 ```Ada
 task body Synthetic_Task is
     Next_Period : Ada.Real_Time.Time := Ada.Real_Time.Time_First + Ada.Real_Time.Microseconds (Initial_Delay.Delay_Time);
@@ -103,7 +106,9 @@ begin
     --  Initialization operations ...
     loop
         delay until Next_Period;
-        Small_Whetstone (Get_Workload (ID, I));
+
+        --  The following procedure "stresses" the processor, with a lot of arithmetical operations, in a time-controlled way.
+        Small_Whetstone (Get_Workload (Task_ID, I));
         I := I + 1;
         Next_Period := Next_Period + Period_To_Add;
     end loop;
