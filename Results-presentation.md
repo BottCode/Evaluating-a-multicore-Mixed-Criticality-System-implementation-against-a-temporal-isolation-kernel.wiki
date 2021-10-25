@@ -99,3 +99,17 @@
 
 ### Empirical utilization comparison
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/3021fb8cd7336edc18a4400fe33bafc7/TSP_util_for_each_core.png)
+
+# Why we choose only the _SEMI-2 WF_ approach
+
+## Experiment 1
+![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/c01be7bc13d28b22f2a89c247c859558/result_taskset_sched_1.png)
+
+## Experiment 2
+![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/035919d6c237e9dd0a83251251098abb/result_taskset_sched_2.png)
+
+## Experiment 3
+![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/cb050a7e7fa22c604b8ec4532c27b5bb/result_taskset_sched_3.png)
+
+## Experiment 4
+![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/5ead0d31505381a1af9382a8b97606c3/result_taskset_sched_4.png)
