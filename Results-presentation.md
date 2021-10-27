@@ -1,4 +1,4 @@
-# Experiment 1
+# Experiment 1: nominal utilization
 
 ## Reproducibility
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/02a985aafd69669699db09d738ec9582/we_vs_authors_1.png)
@@ -26,7 +26,7 @@
 ### Empirical utilization comparison
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/d998ef54ba94b18c34d8e203e783ebf5/comparison_core.png)
 
-# Experiment 2
+# Experiment 2: criticality factor
 
 ## Reproducibility
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/5a9e7739780b852f651d0625614b8ff4/we_vs_authors_2.png)
@@ -46,7 +46,7 @@
 
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/-/raw/develop/results/xu-burns-real-execution/results_to_be_published/results_with_cumulative_histogram/exp_2/BE_by_util.png)
 
-# Experiment 3
+# Experiment 3: HI-crit tasks proportion
 
 ## Reproducibility
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/1940f33fb26c99e7a69c3fd3b93f94f3/we_vs_authors_3.png)
@@ -73,7 +73,7 @@
 ### Empirical utilization comparison
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/56697343f74e76a88b21b80fb38726a5/comparison_core.png)
 
-# Experiment 4
+# Experiment 4: taskset size
 
 ## Reproducibility
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/963af78a8f6a4d856495b09e398751f2/we_vs_authors_4.png)
