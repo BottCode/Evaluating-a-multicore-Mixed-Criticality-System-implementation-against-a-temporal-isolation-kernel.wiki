@@ -24,7 +24,7 @@
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/9d17ada0e6c6568385d4059742d8125c/result_1.png)
 
 ### Empirical utilization comparison
-![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/d998ef54ba94b18c34d8e203e783ebf5/comparison_core.png)
+![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/7c093071c50f95bed8321ce85347f114/comparison_core_1.png)
 
 # Experiment 2: criticality factor
 
