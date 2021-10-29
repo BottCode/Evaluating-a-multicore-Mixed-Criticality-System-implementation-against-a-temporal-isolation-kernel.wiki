@@ -29,6 +29,10 @@
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/-/raw/develop/results/xu-burns-real-execution/results_to_be_published/results_with_cumulative_histogram/exp_1/BE_by_util.png)
 
 ## Utilization quantification
+**_Input Configuration_**
+| Utilizations levels | HI-crit proportion | Tasksets Size | Max Harmonicity |
+|:--------------------:|:---------------:|:----------------------:|:----------------------:|
+|        [1.0, 1.875]       |      0.5      |          12         |          2        |
 
 ### Schedulability analysis comparison
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/9d17ada0e6c6568385d4059742d8125c/result_1.png)
@@ -51,6 +55,7 @@
 | Utilizations levels | Criticality Factor | HI-crit proportion | Tasksets Size | Max Harmonicity |
 |:--------------------:|:---------------:|:---------------:|:----------------------:|:----------------------:|
 |        [1.6, 1.875]       |      [1.5, 4]      |      0.5      |          12         |          2        |
+
 ### Overall
 | Actually schedulable | Deadline missed | Budget exceeded | Safe boundary exceeded |
 |:--------------------:|:---------------:|:---------------:|:----------------------:|
@@ -96,6 +101,11 @@
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/-/raw/develop/results/xu-burns-real-execution/results_to_be_published/results_with_cumulative_histogram/exp_3/BE_by_util.png)
 
 ## Utilization quantification
+**_Input Configuration_**
+| Utilizations levels | HI-crit proportion | Tasksets Size | Max Harmonicity |
+|:--------------------:|:---------------:|:----------------------:|:----------------------:|
+|        [1.0, 1.875]       |      [0.2, 0.8]      |          12         |          2        |
+
 ### Schedulability analysis comparison
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/71963afdf8297ecf0155c13c06e7c2de/result_3.png)
 
@@ -133,6 +143,10 @@
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/-/raw/develop/results/xu-burns-real-execution/results_to_be_published/results_with_cumulative_histogram/exp_4/BE_by_util.png)
 
 ## Utilization quantification
+**_Input Configuration_**
+| Utilizations levels | HI-crit proportion | Tasksets Size | Max Harmonicity |
+|:--------------------:|:---------------:|:----------------------:|:----------------------:|
+|        [1.0, 1.875]       |      [0.5]      |        {15, 20, 21, 22, 23}          |          2        |
 ### Schedulability analysis comparison
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/bda42ed3a4b430ca7cd24605b15dac2a/result_4.png)
 
