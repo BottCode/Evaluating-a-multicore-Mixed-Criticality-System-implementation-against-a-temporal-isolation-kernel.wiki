@@ -1,15 +1,19 @@
 # Experiment 1: nominal utilization
 
 ## Reproducibility
-
 **_Our Input Configuration_**
 | Utilizations levels | Criticality Factor | HI-crit proportion | Tasksets Size | Max Harmonicity |
 |:--------------------:|:---------------:|:---------------:|:----------------------:|:----------------------:|
-|        [1.6, 1.875]       |      2      |      0.5      |          12         |          2        |
+|        [1.6, 2.1]       |      2      |      0.5      |          12         |          2        |
 
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/02a985aafd69669699db09d738ec9582/we_vs_authors_1.png)
 
 ## Realism
+**_Input Configuration_**
+| Utilizations levels | Criticality Factor | HI-crit proportion | Tasksets Size | Max Harmonicity |
+|:--------------------:|:---------------:|:---------------:|:----------------------:|:----------------------:|
+|        [1.6, 1.875]       |      2      |      0.5      |          12         |          2        |
+
 ### Overall
 | Actually schedulable | Deadline missed | Budget exceeded | Safe boundary exceeded |
 |:--------------------:|:---------------:|:---------------:|:----------------------:|
@@ -38,11 +42,15 @@
 **_Our Input Configuration_**
 | Utilizations levels | Criticality Factor | HI-crit proportion | Tasksets Size | Max Harmonicity |
 |:--------------------:|:---------------:|:---------------:|:----------------------:|:----------------------:|
-|        [1.6, 1.875]       |      [1.5, 4]      |      0.5      |          12         |          2        |
+|        [1.6, 2.1]       |      [1.5, 4]      |      0.5      |          12         |          2        |
 
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/5a9e7739780b852f651d0625614b8ff4/we_vs_authors_2.png)
 
 ## Realism
+**_Input Configuration_**
+| Utilizations levels | Criticality Factor | HI-crit proportion | Tasksets Size | Max Harmonicity |
+|:--------------------:|:---------------:|:---------------:|:----------------------:|:----------------------:|
+|        [1.6, 1.875]       |      [1.5, 4]      |      0.5      |          12         |          2        |
 ### Overall
 | Actually schedulable | Deadline missed | Budget exceeded | Safe boundary exceeded |
 |:--------------------:|:---------------:|:---------------:|:----------------------:|
@@ -63,11 +71,16 @@
 **_Our Input Configuration_**
 | Utilizations levels | Criticality Factor | HI-crit proportion | Tasksets Size | Max Harmonicity |
 |:--------------------:|:---------------:|:---------------:|:----------------------:|:----------------------:|
-|        [1.6, 1.875]       |      2      |      [0.1, 0.9]      |          12         |          2        |
+|        [1.6, 2.1]       |      2      |      [0.1, 0.9]      |          12         |          2        |
 
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/1940f33fb26c99e7a69c3fd3b93f94f3/we_vs_authors_3.png)
 
 ## Realism
+**_Input Configuration_**
+| Utilizations levels | Criticality Factor | HI-crit proportion | Tasksets Size | Max Harmonicity |
+|:--------------------:|:---------------:|:---------------:|:----------------------:|:----------------------:|
+|        [1.6, 1.875]       |      2      |      [0.5, 0.9]      |          12         |          2        |
+
 ### Overall
 | Actually schedulable | Deadline missed | Budget exceeded | Safe boundary exceeded |
 |:--------------------:|:---------------:|:---------------:|:----------------------:|
@@ -95,11 +108,16 @@
 **_Our Input Configuration_**
 | Utilizations levels | Criticality Factor | HI-crit proportion | Tasksets Size | Max Harmonicity |
 |:--------------------:|:---------------:|:---------------:|:----------------------:|:----------------------:|
-|        [1.6, 1.875]       |      2      |      0.5      |          {8, 10, 12, 15, 20, 25, 30, 35}         |          35        |
+|        [1.6, 2.1]       |      2      |      0.5      |          {8, 10, 12, 15, 20, 25, 30, 35}         |          35        |
 
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/963af78a8f6a4d856495b09e398751f2/we_vs_authors_4.png)
 
 ## Realism
+**_Input Configuration_**
+| Utilizations levels | Criticality Factor | HI-crit proportion | Tasksets Size | Max Harmonicity |
+|:--------------------:|:---------------:|:---------------:|:----------------------:|:----------------------:|
+|        [1.6, 1.875]       |      2      |      0.5      |     {15, 20, 21, 22, 23, 24, 25, 30, 35}         |          35        |
+
 ### Overall
 | Actually schedulable | Deadline missed | Budget exceeded | Safe boundary exceeded |
 |:--------------------:|:---------------:|:---------------:|:----------------------:|
